@@ -112,13 +112,13 @@ Prediction System
 
 The project uses Random Forest Classifier, which performs well for classification problems with large feature sets.
 
-# Evaluation Metrics
+ Evaluation Metrics
 
-# Accuracy Score
+ Accuracy Score
 
-# Confusion Matrix
+ Confusion Matrix
 
-# Classification Report
+ Classification Report
 
 # How to Run the Project
 
